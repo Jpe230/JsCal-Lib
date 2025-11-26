@@ -1,0 +1,18 @@
+# Build output
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.user
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
